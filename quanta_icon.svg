@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2160" height="2160" viewBox="0 0 2160 2160">
+  <defs>
+    <linearGradient id="bg" gradientUnits="userSpaceOnUse" x1="0" y1="2160" x2="2160" y2="0">
+      <stop offset="0" stop-color="#5F19EC"/>
+      <stop offset="0.25" stop-color="#6F27EE"/>
+      <stop offset="0.5" stop-color="#8439F1"/>
+      <stop offset="0.75" stop-color="#9B4EF4"/>
+      <stop offset="1" stop-color="#B363F7"/>
+    </linearGradient>
+    <linearGradient id="ring" gradientUnits="userSpaceOnUse" x1="0.0" y1="542.2" x2="129.0" y2="1831.8">
+      <stop offset="0" stop-color="#fff" stop-opacity="0.957"/>
+      <stop offset="0.0429" stop-color="#fff" stop-opacity="0.928"/>
+      <stop offset="0.127" stop-color="#fff" stop-opacity="0.868"/>
+      <stop offset="0.2112" stop-color="#fff" stop-opacity="0.818"/>
+      <stop offset="0.2944" stop-color="#fff" stop-opacity="0.774"/>
+      <stop offset="0.3785" stop-color="#fff" stop-opacity="0.736"/>
+      <stop offset="0.4622" stop-color="#fff" stop-opacity="0.703"/>
+      <stop offset="0.5459" stop-color="#fff" stop-opacity="0.675"/>
+      <stop offset="0.63" stop-color="#fff" stop-opacity="0.65"/>
+      <stop offset="0.7133" stop-color="#fff" stop-opacity="0.63"/>
+      <stop offset="0.7974" stop-color="#fff" stop-opacity="0.614"/>
+      <stop offset="0.8811" stop-color="#fff" stop-opacity="0.604"/>
+      <stop offset="0.9648" stop-color="#fff" stop-opacity="0.603"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0.603"/>
+    </linearGradient>
+    <linearGradient id="fadeGrad" gradientUnits="userSpaceOnUse" x1="0.0" y1="849.7" x2="88.6" y2="1735.2">
+      <stop offset="0" stop-color="#fff" stop-opacity="0.3975"/>
+      <stop offset="0.0288" stop-color="#fff" stop-opacity="0.393"/>
+      <stop offset="0.164" stop-color="#fff" stop-opacity="0.372"/>
+      <stop offset="0.3" stop-color="#fff" stop-opacity="0.354"/>
+      <stop offset="0.4356" stop-color="#fff" stop-opacity="0.337"/>
+      <stop offset="0.571" stop-color="#fff" stop-opacity="0.324"/>
+      <stop offset="0.707" stop-color="#fff" stop-opacity="0.314"/>
+      <stop offset="0.8425" stop-color="#fff" stop-opacity="0.306"/>
+      <stop offset="0.978" stop-color="#fff" stop-opacity="0.302"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0.3015"/>
+    </linearGradient>
+    <mask id="fade" maskUnits="userSpaceOnUse" x="0" y="0" width="2160" height="2160">
+      <rect width="2160" height="2160" fill="url(#fadeGrad)"/>
+    </mask>
+    <mask id="inside" maskUnits="userSpaceOnUse" x="0" y="0" width="2160" height="2160">
+      <path fill="#fff" d="M1080.0 481.3C1151.2 481.3 1193.4 511.2 1441.2 640.5C1670.1 759.9 1679.7 785.7 1679.7 1060.8L1679.7 1099.2C1679.7 1374.3 1670.1 1400.1 1441.2 1519.5C1193.4 1648.8 1151.2 1678.7 1080.0 1678.7C1008.8 1678.7 966.6 1648.8 718.8 1519.5C489.9 1400.1 480.3 1374.3 480.3 1099.2L480.3 1060.8C480.3 785.7 489.9 759.9 718.8 640.5C966.6 511.2 1008.8 481.3 1080.0 481.3Z"/>
+      <path fill="none" stroke="#000" stroke-width="90" d="M1080.0 481.3C1151.2 481.3 1193.4 511.2 1441.2 640.5C1670.1 759.9 1679.7 785.7 1679.7 1060.8L1679.7 1099.2C1679.7 1374.3 1670.1 1400.1 1441.2 1519.5C1193.4 1648.8 1151.2 1678.7 1080.0 1678.7C1008.8 1678.7 966.6 1648.8 718.8 1519.5C489.9 1400.1 480.3 1374.3 480.3 1099.2L480.3 1060.8C480.3 785.7 489.9 759.9 718.8 640.5C966.6 511.2 1008.8 481.3 1080.0 481.3Z"/>
+    </mask>
+  </defs>
+
+  <rect width="2160" height="2160" fill="url(#bg)"/>
+
+  <g mask="url(#inside)">
+    <g mask="url(#fade)">
+      <path fill="none" stroke="#fff" stroke-width="90" stroke-linejoin="miter" d="M440 760L1080 1080L1720 760M1080 1080L1080 1700"/>
+    </g>
+  </g>
+
+  <path fill="none" stroke="url(#ring)" stroke-width="90" stroke-linejoin="round" d="M1080.0 481.3C1151.2 481.3 1193.4 511.2 1441.2 640.5C1670.1 759.9 1679.7 785.7 1679.7 1060.8L1679.7 1099.2C1679.7 1374.3 1670.1 1400.1 1441.2 1519.5C1193.4 1648.8 1151.2 1678.7 1080.0 1678.7C1008.8 1678.7 966.6 1648.8 718.8 1519.5C489.9 1400.1 480.3 1374.3 480.3 1099.2L480.3 1060.8C480.3 785.7 489.9 759.9 718.8 640.5C966.6 511.2 1008.8 481.3 1080.0 481.3Z"/>
+</svg>
